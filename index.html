@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yao-Shun (Patrick) Chuang | Clinical AI Researcher</title>
-<meta name="description" content="Clinical AI researcher building and evaluating locally deployable language models for clinical information extraction. Ph.D. in Biomedical Informatics expected December 2026 at UTHealth Houston.">
+<meta name="description" content="Clinical AI researcher building and evaluating locally deployable language models for clinical information extraction. Ph.D. in Biomedical Informatics, UTHealth Houston, December 2026.">
 <meta name="author" content="Yao-Shun (Patrick) Chuang">
 <link rel="canonical" href="https://lifestrugglee.github.io/">
 <meta property="og:type" content="profile">
@@ -486,7 +486,7 @@
       <img class="portrait" src="PatrickChuang.JPG" width="1826" height="2016" alt="Portrait of Yao-Shun (Patrick) Chuang" decoding="async" fetchpriority="high" onerror="this.remove()">
       <div class="hero-id">
         <h1>Yao-Shun (Patrick) Chuang</h1>
-        <p class="role">Clinical AI researcher. Ph.D. candidate in Biomedical Informatics at UTHealth Houston, expected December 2026.</p>
+        <p class="role">Clinical AI researcher. Ph.D. in Biomedical Informatics, UTHealth Houston, December 2026.</p>
       </div>
     </div>
 
@@ -498,9 +498,9 @@
     </div>
 
     <dl class="facts">
-      <div><dt>Available</dt><dd>January 2027</dd></div>
+      <div><dt>Available</dt><dd>February 2027</dd></div>
       <div><dt>Location</dt><dd>Houston, TX, open to relocation</dd></div>
-      <div><dt>Work authorization</dt><dd>F-1 STEM OPT eligible, up to 36 months</dd></div>
+      <div><dt>Work authorization</dt><dd>Authorized under F-1 OPT; STEM OPT eligible, up to 36 months total</dd></div>
       <div><dt>Profiles</dt><dd><a href="https://scholar.google.com/citations?hl=en&amp;user=EGJlBtcAAAAJ">Scholar</a>, <a href="https://orcid.org/0000-0001-9582-9222">ORCID</a>, <a href="https://www.linkedin.com/in/yao-shun-chuang/">LinkedIn</a>, <a href="https://github.com/lifestrugglee/">GitHub</a></dd></div>
     </dl>
   </section>
@@ -515,7 +515,7 @@
           <li class="work-item">
             <h3>Self-prompting small language models for clinical extraction</h3>
             <p class="meta">Journal of Biomedical Informatics, 2026</p>
-            <p class="desc">I developed a framework for locally deployed language models to generate and refine their own prompts for clinical entity extraction. I fine-tuned Qwen2.5-14B-Instruct with QLoRA and direct preference optimization using 200 annotated dental notes, then evaluated it on 1,000 held-out notes.</p>
+            <p class="desc">I developed a framework for locally deployed language models to generate and refine their own prompts for clinical entity extraction. I fine-tuned Qwen2.5-14B-Instruct with QLoRA and direct preference optimization using 200 annotated dental notes, then evaluated it on 1,000 held-out notes. Across 10 models, self-prompt scores tracked model rankings on expert-annotated notes (Kendall's &tau; = 0.78), so they can help choose which model suits a task.</p>
             <div class="links"><a href="https://doi.org/10.1016/j.jbi.2026.105121">Read the journal article</a></div>
             <div class="result"><span class="fig">0.86</span><span class="what">soft-match micro-F1 across 19 entity types</span></div>
           </li>
@@ -531,8 +531,8 @@
           <li class="work-item">
             <h3>Medical vision-language model</h3>
             <p class="meta">Research Scientist Intern, PAII Inc., 2025</p>
-            <p class="desc">Within a team project, fine-tuned a 32B vision-language model with LoRA on medical image-dialogue data, improving diagnosis extraction over the zero-shot baseline (results confidential). Built pipelines for imaging and multi-turn clinical conversations with structured prompting for anatomical localization and bounding boxes, and served the model with vLLM across four A100 GPUs.</p>
-            <div class="result"><span class="fig">4 A100s</span><span class="what">for vLLM inference with tensor parallelism</span></div>
+            <p class="desc">Within a team project, fine-tuned a 32B vision-language model with LoRA on medical image-dialogue data, improving diagnosis extraction over the zero-shot baseline (results confidential). Built pipelines for imaging and multi-turn clinical conversations with structured prompting for anatomical localization and bounding boxes, grounded generation in standardized terminology with UMLS concept-graph retrieval, and served the model with vLLM across four A100 GPUs.</p>
+            <div class="result"><span class="fig">~4&times;</span><span class="what">less weight memory with 4-bit GPTQ than BF16</span></div>
           </li>
 
           <li class="work-item">
@@ -554,9 +554,9 @@
           <li class="work-item">
             <h3>Privacy risks in LLM-generated clinical notes</h3>
             <p class="meta">JAMIA, 2025</p>
-            <p class="desc">Designed PHI-injection and leakage-analysis methods to measure the privacy and utility trade-offs of synthetic clinical text, and compared conditioning and synthetic-PHI strategies through downstream ICD-9 coding. Related co-authored work compares de-identified, synthetic, and hybrid notes as ways to share clinical text.</p>
+            <p class="desc">Designed PHI-injection and leakage-analysis methods to measure the privacy and utility trade-offs of synthetic clinical text, and compared conditioning and synthetic-PHI strategies through downstream ICD-9 coding across 9,817 LLM-generated notes. Keyword conditioning cut PHI exposure by more than 99%, and synthetic-PHI injection beat de-identification on downstream accuracy in 6 of 9 configurations. Related co-authored work compares de-identified, synthetic, and hybrid notes as ways to share clinical text.</p>
             <div class="links"><a href="https://doi.org/10.1093/jamia/ocaf037">Read the paper</a></div>
-            <div class="result"><span class="fig">9,817</span><span class="what">LLM-generated clinical notes analyzed</span></div>
+            <div class="result"><span class="fig">&gt;99%</span><span class="what">less PHI exposure with keyword conditioning</span></div>
           </li>
         </ul>
 
@@ -571,9 +571,9 @@
       <h2 id="about-h">About</h2>
       <div class="section-body prose">
         <p class="lede">I develop privacy-aware language-model methods that extract clinical information from electronic health records. In dental informatics, this work has shown that models trained on synthetic notes transfer across institutions, and that structured diagnoses tend to understate disease stage compared with the narrative notes.</p>
-        <p>My dissertation, advised by Dr. Xiaoqian Jiang at UTHealth Houston, reduces the annotation, prompt-engineering, and privacy barriers to clinical information extraction with large language models. In 2025 I spent a summer at PAII Inc. working on a 32B medical vision-language model.</p>
-        <p>Before informatics I trained as a respiratory therapist in Taiwan, worked as a software engineer, and studied cardiorespiratory physiology in a bioengineering master's. Clinical training taught me what a note is for; engineering taught me to build the tools that make a model useful outside a notebook.</p>
-        <p>I'm looking for faculty, research scientist, and applied ML positions in clinical AI, starting January 2027.</p>
+        <p>My dissertation, advised by Dr. Xiaoqian Jiang at UTHealth Houston, addressed the annotation, prompt-engineering, and privacy barriers to clinical information extraction with large language models. In 2025 I spent a summer at PAII Inc. working on a 32B medical vision-language model.</p>
+        <p>Before informatics I trained as a respiratory therapist in Taiwan, worked as a software engineer, and studied cardiorespiratory physiology in a biomedical engineering master's. Clinical training taught me what a note is for; engineering taught me to build the tools that make a model useful outside a notebook.</p>
+        <p>I'm looking for faculty, research scientist, and applied ML positions in clinical AI, starting February 2027.</p>
       </div>
     </section>
 
@@ -582,7 +582,7 @@
       <div class="section-body">
         <ul class="roles">
           <li>
-            <div class="role-head"><h3>Graduate Research Assistant</h3><span class="when">May 2021 &ndash; present</span></div>
+            <div class="role-head"><h3>Graduate Research Assistant</h3><span class="when">May 2021 &ndash; Dec. 2026</span></div>
             <p class="org">UTHealth Houston, Dr. Xiaoqian Jiang's Lab</p>
             <ul>
               <li>Clinical language models for low-resource settings: self-prompting small language models, synthetic training data, and cross-institutional evaluation.</li>
@@ -595,6 +595,7 @@
             <p class="org">PAII Inc., Palo Alto, CA</p>
             <ul>
               <li>Within a team project, fine-tuned a 32B vision-language model with LoRA on medical image-dialogue data and quantized it to 4-bit GPTQ, cutting weight memory about fourfold versus BF16.</li>
+              <li>Integrated UMLS concept-graph retrieval into prompts to ground generation in standardized clinical terminology.</li>
               <li>Developed multimodal pipelines for medical imaging and multi-turn clinical conversations, with structured prompting for anatomical localization and bounding-box prediction.</li>
               <li>Implemented vLLM inference across four A100 GPUs with tensor parallelism and batched generation for evaluation and deployment.</li>
             </ul>
@@ -653,7 +654,7 @@
           <li>
             <span class="pub-title">Self-prompting small language models for privacy-sensitive clinical information extraction</span>
             <span class="pub-authors"><strong>Chuang YS</strong>, Mody T, Singh UP, Shiraz S, Lee CT, Brandon R, Walji MF, Jiang X, Tokede O</span>
-            <span class="pub-venue"><em>Journal of Biomedical Informatics</em>, 2026, article 105121. <a href="https://doi.org/10.1016/j.jbi.2026.105121" aria-label="Paper: Self-prompting small language models">Paper</a></span>
+            <span class="pub-venue"><em>Journal of Biomedical Informatics</em>, 2026;184:105121. <a href="https://doi.org/10.1016/j.jbi.2026.105121" aria-label="Paper: Self-prompting small language models">Paper</a></span>
           </li>
           <li>
             <span class="pub-title">Cross-institutional dental electronic health record entity extraction via generative artificial intelligence and synthetic notes</span>
@@ -677,7 +678,7 @@
           </li>
           <li>
             <span class="pub-title">Respiratory event-induced blood pressure oscillations vary by sleep stage in sleep apnea patients</span>
-            <span class="pub-authors"><strong>Chuang YS</strong>, Alex RM, Jani M, Watenpaugh DE, Vilimkova Kahankova R, Sands SA, Behbehani K</span>
+            <span class="pub-authors"><strong>Chuang YS</strong> (published as Chaung YS), Alex RM, Jani M, Watenpaugh DE, Vilimkova Kahankova R, Sands SA, Behbehani K</span>
             <span class="pub-venue"><em>Sleep Disorders</em>, 2023;2023:8787132. <a href="https://doi.org/10.1155/2023/8787132" aria-label="Paper: Blood pressure oscillations vary by sleep stage">Paper</a></span>
           </li>
         </ul>
@@ -761,12 +762,12 @@
       <div class="section-body">
         <ul class="edu">
           <li>
-            <div class="role-head"><h3>Ph.D., Biomedical Informatics</h3><span class="when">2021 &ndash; expected Dec. 2026</span></div>
+            <div class="role-head"><h3>Ph.D., Biomedical Informatics</h3><span class="when">2021 &ndash; Dec. 2026</span></div>
             <p class="org">UTHealth Houston, McWilliams School of Biomedical Informatics</p>
             <p class="detail">Dissertation: <em>Reducing Annotation, Prompt-Engineering, and Privacy Barriers in Clinical Information Extraction with Large Language Models.</em> Advisor: Xiaoqian Jiang, PhD.</p>
           </li>
           <li>
-            <div class="role-head"><h3>M.S., Bioengineering</h3><span class="when">2018 &ndash; 2020</span></div>
+            <div class="role-head"><h3>M.S., Biomedical Engineering</h3><span class="when">2018 &ndash; 2020</span></div>
             <p class="org">University of Texas at Arlington</p>
           </li>
           <li>
@@ -815,7 +816,7 @@
     <section class="section" id="contact" aria-labelledby="contact-h">
       <h2 id="contact-h">Contact</h2>
       <div class="section-body">
-        <p class="lede">I'm available from January 2027 and glad to talk about faculty, research scientist, and applied ML positions in clinical AI. Email is the fastest way to reach me.</p>
+        <p class="lede">I'm available from February 2027 and glad to talk about faculty, research scientist, and applied ML positions in clinical AI. Email is the fastest way to reach me.</p>
         <a class="contact-mail" href="mailto:iwill0202@gmail.com">iwill0202@gmail.com</a>
         <p><a href="https://www.linkedin.com/in/yao-shun-chuang/">LinkedIn</a>, <a href="https://scholar.google.com/citations?hl=en&amp;user=EGJlBtcAAAAJ">Google Scholar</a>, <a href="https://orcid.org/0000-0001-9582-9222">ORCID</a>, and <a href="https://github.com/lifestrugglee/">GitHub</a>.</p>
       </div>
@@ -844,7 +845,7 @@
 </main>
 
 <footer>
-  <div class="wrap">&copy; 2026 Yao-Shun (Patrick) Chuang. Last updated November 2026.</div>
+  <div class="wrap">&copy; 2026 Yao-Shun (Patrick) Chuang. Last updated December 2026.</div>
 </footer>
 
 <script>
